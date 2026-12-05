@@ -130,34 +130,31 @@ The app reads `data/bills.json`, which is committed. Rebuild it only to add or u
    pdftotext -layout data/sources/HB01920.pdf data/sources/HB01920.txt
    ```
 
-4. Back up the current cache. The next step replaces the whole file with only the bills in `data/sources`.
-
-   ```bash
-   cp data/bills.json data/bills.backup.json
-   ```
-
-5. Run the extraction. It sends each text file to Grok and writes the JASPER fields with section numbers. It needs `XAI_API_KEY`.
+4. Run the extraction. It sends each text file to Grok, reads the JASPER fields with section numbers, and merges each bill into `data/bills.json` by its bill number. New values replace old ones. Fields that the script does not write stay as they are. Bills with no text file stay unchanged, and new bills go at the end. It needs `XAI_API_KEY`.
 
    ```bash
    node --env-file=.env scripts/extract.mjs
    ```
 
-6. Review each new entry against its PDF. Then add the fields that the script does not write:
+5. Review the changes against each PDF. `git diff data/bills.json` shows them, and `git checkout data/bills.json` undoes them.
+
+6. Add the fields that the script does not write to each new bill:
    - `status_step`: one of `isinampa`, `komite`, `plenaryo`, `senado`, `batas`.
    - `date_filed`: from the bill's TOML file.
    - `text_en` for each JASPER field.
 
-   Use the existing entries in `data/bills.backup.json` as the model.
+   Use the existing entries as the model.
 
 7. Check the result:
 
    ```bash
    npm run check
+   node --test scripts/merge-bills.test.mjs
    ```
 
 `data/translations/ceb.json` holds a saved Cebuano card for each bill, so Cebuano works without Grok. A bill that is not in this file is translated by Grok when a visitor opens it in Cebuano.
 
-Git ignores `data/sources` and `data/bills.backup.json`, because they are only inputs.
+Git ignores `data/sources`, because the text files are only inputs.
 
 ### 6. Deploy to Cloudflare (optional)
 

@@ -10,7 +10,6 @@ node_modules
 .dev.vars
 *.tsbuildinfo
 /data/sources/
-/data/bills.backup.json
 .claude/
 .cursor/
 
