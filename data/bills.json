@@ -1,0 +1,334 @@
+[
+  {
+    "bill_no": "HB 1920",
+    "chamber": "House",
+    "title": "An Act Establishing a Regulatory Framework for a Robust, Reliable, and Trustworthy Development, Application, and Use of Artificial Intelligence Systems, Creating the Philippine Council on Artificial Intelligence, Delineating the Roles of Various Government Agencies, Defining and Penalizing Certain Prohibited Acts",
+    "short_title": "Artificial Intelligence Development and Regulation Act",
+    "authors": ["Gerville \"Jinky Bitrics\" R. Luistro"],
+    "status": "Pending in the Committee",
+    "status_step": "komite",
+    "date_filed": "2025-07-15",
+    "source_url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB01920.pdf",
+    "plain_summary_fil": "Isinampa ni Rep. Gerville Luistro noong Hulyo 15, 2025 ang panukalang gagawa ng Philippine Council on Artificial Intelligence. May kulong na anim na buwan hanggang anim na taon ang ipinagbabawal na paggamit ng AI.",
+    "J": {
+      "text_fil": "Pambansang panukala ito. Saklaw ang development, application, at use ng AI systems. Puwedeng parusahan ang sinumang tao. Kung kumpanya ang lumabag, ang kulong ay sa mga responsable na direktor o opisyal.",
+      "text_en": "This is a national bill. It covers the development, application, and use of AI systems. Any person can be punished. If a company breaks it, imprisonment falls on the responsible directors or officers.",
+      "sections": ["Sec. 3", "Sec. 25", "Sec. 26"]
+    },
+    "A": {
+      "text_fil": "Ang may-akda ay si Rep. Atty. Gerville \"Jinky Bitrics\" R. Luistro. Layunin nitong itaguyod ang AI para sa pag-unlad ng bansa, at lagyan ito ng regulasyon.",
+      "text_en": "The author is Rep. Atty. Gerville \"Jinky Bitrics\" R. Luistro. The aim is to develop AI for national progress and to regulate it.",
+      "sections": ["Sec. 2"]
+    },
+    "S": {
+      "text_fil": "Sakop ang AI systems gaya ng machine learning, deep learning, natural language processing, at robotics. Ipinagbabawal ang lethal autonomous weapons, ang AI social scoring, at ang paggamit ng AI para kontrolin ang tao nang lampas sa kanyang malay. May seksyon sa AI policies ng employer at sa job displacement. Hindi binanggit sa panukala ang pekeng video o pekeng boses bilang hiwalay na paksa. Walang hiwalay na klaseng high-risk.",
+      "text_en": "It covers AI systems such as machine learning, deep learning, natural language processing, and robotics. It prohibits lethal autonomous weapons, AI social scoring, and using AI to control a person beyond their consciousness. It has sections on employer AI policies and job displacement. The bill does not name synthetic face or voice media as its own topic. It has no separate high-risk class.",
+      "sections": ["Sec. 3", "Sec. 19", "Sec. 20", "Sec. 24"]
+    },
+    "P": {
+      "text_fil": "Ang sinadyang paglabag sa ipinagbabawal na paggamit ay may kulong na hindi bababa sa anim na buwan at hindi hihigit sa anim na taon. Kung opisyal ng gobyerno ang nagkasala, may perpetual absolute disqualification sa pwesto. Kung dayuhan, puwedeng i-deport. Walang halaga ng multang piso sa seksyong ito.",
+      "text_en": "A willful violation of the prohibited uses is punished by imprisonment of not less than six months and not more than six years. A public official gets perpetual absolute disqualification from public office. An alien can be deported. This section states no peso fine.",
+      "sections": ["Sec. 24", "Sec. 25", "Sec. 26"]
+    },
+    "E": {
+      "text_fil": "Gagawin ang Philippine Council on Artificial Intelligence sa ilalim ng DICT bilang policy-making at advisory body. May Artificial Intelligence Board para isakatuparan ang batas. Ang DOST ang gagawa ng implementing rules sa loob ng 90 araw. Ang kulong ay pagkatapos mahatulan.",
+      "text_en": "It creates the Philippine Council on Artificial Intelligence under the DICT as a policy-making and advisory body. An Artificial Intelligence Board carries out the act. The DOST writes the implementing rules within 90 days. Imprisonment follows conviction.",
+      "sections": ["Sec. 6", "Sec. 9", "Sec. 25", "Sec. 28"],
+      "body_name": "Philippine Council on Artificial Intelligence (PCAI)"
+    },
+    "R": {
+      "obligations_fil": "Ang mga designer, developer, at deployer ay dapat magbigay ng plain-language na paliwanag na may AI na ginagamit, sino ang responsable, at bakit ganoon ang resulta. Dapat nilang protektahan ang privacy by default at iwasan ang algorithmic discrimination.",
+      "obligations_en": "Designers, developers, and deployers must give a plain-language notice that an AI system is in use, who is responsible, and why the outcome happened. They must protect privacy by default and avoid algorithmic discrimination.",
+      "citizen_rights_fil": "May karapatan kang proteksyon laban sa hindi ligtas na AI, laban sa diskriminasyon ng algorithm, sa privacy, na malaman kung ginagamit ang AI, at na mag-opt out para sa tao kung nararapat, at mag-apela.",
+      "citizen_rights_en": "You have a right to protection from unsafe AI, against algorithmic discrimination, to privacy, to know when AI is used, to opt out for a human alternative where appropriate, and to appeal.",
+      "sections": ["Sec. 5"]
+    },
+    "not_stated": []
+  },
+  {
+    "bill_no": "HB 2827",
+    "chamber": "House",
+    "title": "An Act Establishing a Regulatory Framework for a Robust, Reliable, and Trustworthy Development, Application, and Use of Artificial Intelligence Systems, Creating the Philippine Council on Artificial Intelligence, Delineating the Roles of Various Government Agencies, Defining and Penalizing Certain Prohibited Acts",
+    "short_title": "Artificial Intelligence Development and Regulation Act",
+    "authors": [
+      "Miguel Luis R. Villafuerte",
+      "Vincenzo Renato Luigi R. Villafuerte",
+      "Tsuyoshi Anthony G. Horibata",
+      "Terry L. Ridon"
+    ],
+    "status": "Pending in the Committee",
+    "status_step": "komite",
+    "date_filed": "2025-07-31",
+    "source_url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB02827.pdf",
+    "plain_summary_fil": "Isinampa nina Rep. Miguel Luis Villafuerte at mga kasama noong Hulyo 31, 2025 ang hiwalay na filing ng Artificial Intelligence Development and Regulation Act. Gagawa rin ito ng Philippine Council on Artificial Intelligence, at may kaparehong kulong na anim na buwan hanggang anim na taon.",
+    "J": {
+      "text_fil": "Pambansang panukala ito. Saklaw ang development, application, at use ng AI systems. Puwedeng parusahan ang sinumang tao. Kung kumpanya ang lumabag, ang kulong ay sa mga responsable na direktor o opisyal.",
+      "text_en": "This is a national bill. It covers the development, application, and use of AI systems. Any person can be punished. If a company breaks it, imprisonment falls on the responsible directors or officers.",
+      "sections": ["Sec. 3", "Sec. 25", "Sec. 26"]
+    },
+    "A": {
+      "text_fil": "Ang mga may-akda ay sina Rep. Miguel Luis R. Villafuerte, Rep. Vincenzo Renato Luigi R. Villafuerte, Rep. Tsuyoshi Anthony G. Horibata, at Rep. Terry L. Ridon. Layunin nitong itaguyod ang AI para sa pag-unlad, at lagyan ito ng regulasyon.",
+      "text_en": "The authors are Rep. Miguel Luis R. Villafuerte, Rep. Vincenzo Renato Luigi R. Villafuerte, Rep. Tsuyoshi Anthony G. Horibata, and Rep. Terry L. Ridon. The aim is to develop AI and to regulate it.",
+      "sections": ["Sec. 2"]
+    },
+    "S": {
+      "text_fil": "Sakop ang AI systems gaya ng machine learning, deep learning, natural language processing, at robotics. Ipinagbabawal ang lethal autonomous weapons, ang AI social scoring, at ang pagkontrol sa tao nang lampas sa kanyang malay. May AI governance policies para sa employer. Ang DOLE ang gagawa ng Job Displacement Program. Hindi binanggit sa panukala ang pekeng video o pekeng boses bilang hiwalay na paksa. Walang hiwalay na klaseng high-risk.",
+      "text_en": "It covers AI systems such as machine learning, deep learning, natural language processing, and robotics. It prohibits lethal autonomous weapons, AI social scoring, and control of a person beyond their consciousness. It has employer AI governance policies. DOLE creates a Job Displacement Program. The bill does not name synthetic face or voice media as its own topic. It has no separate high-risk class.",
+      "sections": ["Sec. 3", "Sec. 19", "Sec. 20", "Sec. 24"]
+    },
+    "P": {
+      "text_fil": "Ang sinadyang paglabag sa ipinagbabawal na paggamit ay may kulong na hindi bababa sa anim na buwan at hindi hihigit sa anim na taon. Kung opisyal ng gobyerno ang nagkasala, may perpetual absolute disqualification sa pwesto. Kung dayuhan, puwedeng i-deport. Walang halaga ng multang piso sa seksyong ito.",
+      "text_en": "A willful violation of the prohibited uses is punished by imprisonment of not less than six months and not more than six years. A public official gets perpetual absolute disqualification from public office. An alien can be deported. This section states no peso fine.",
+      "sections": ["Sec. 24", "Sec. 25", "Sec. 26"]
+    },
+    "E": {
+      "text_fil": "Gagawin ang Philippine Council on Artificial Intelligence. May Artificial Intelligence Board para isakatuparan ang batas. Ang DOLE ang gagawa ng Job Displacement Program. Ang DOST ang gagawa ng implementing rules sa loob ng 90 araw. Ang kulong ay pagkatapos mahatulan.",
+      "text_en": "It creates the Philippine Council on Artificial Intelligence. An Artificial Intelligence Board carries out the act. DOLE creates the Job Displacement Program. The DOST writes the implementing rules within 90 days. Imprisonment follows conviction.",
+      "sections": ["Sec. 6", "Sec. 9", "Sec. 20", "Sec. 28"],
+      "body_name": "Philippine Council on Artificial Intelligence (PCAI)"
+    },
+    "R": {
+      "obligations_fil": "Ang mga designer, developer, at deployer ay dapat magbigay ng plain-language na paliwanag na may AI na ginagamit, sino ang responsable, at bakit ganoon ang resulta. Dapat nilang iwasan ang algorithmic discrimination at protektahan ang privacy by default. May Job Displacement Program ang DOLE para sa empleyadong apektado.",
+      "obligations_en": "Designers, developers, and deployers must give a plain-language notice that AI is in use, who is responsible, and why the outcome happened. They must avoid algorithmic discrimination and protect privacy by default. DOLE runs a Job Displacement Program for an affected employee.",
+      "citizen_rights_fil": "May karapatan kang proteksyon laban sa hindi ligtas na AI, laban sa diskriminasyon ng algorithm, sa privacy, na malaman kung ginagamit ang AI, at na mag-opt out para sa tao kung nararapat, at mag-apela.",
+      "citizen_rights_en": "You have a right to protection from unsafe AI, against algorithmic discrimination, to privacy, to know when AI is used, to opt out for a human alternative where appropriate, and to appeal.",
+      "sections": ["Sec. 5", "Sec. 20"]
+    },
+    "not_stated": []
+  },
+  {
+    "bill_no": "HB 7913",
+    "chamber": "House",
+    "title": "An Act Establishing an Open Data and Responsible Artificial Intelligence Foundation for Government, Promoting Investment in Open Data Platforms, Adopting Ethical and Responsible AI Guidelines, Delivering Citizen-Centric AI Services, and Mandating Periodic Public Reporting",
+    "short_title": "Open Data and Responsible AI Foundation Act",
+    "authors": ["Robert Nazal"],
+    "status": "Introduced",
+    "status_step": "isinampa",
+    "date_filed": "2026-02-23",
+    "source_url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB07913.pdf",
+    "plain_summary_fil": "Isinampa ni Rep. Robert Nazal noong Pebrero 23, 2026 ang panukala para sa open data at responsible AI ng gobyerno. Gagawa ito ng isang Council na chair ang DICT. Walang nakasaad na multang piso o taon ng kulong.",
+    "J": {
+      "text_fil": "Saklaw ang national government agencies, GOCC, constitutional commissions, state universities and colleges, at LGU hanggang practicable. Saklaw din ang pribadong entity na kumokontrata sa gobyerno para gumawa, mag-deploy, o mag-maintain ng AI.",
+      "text_en": "It covers national government agencies, GOCCs, constitutional commissions, state universities and colleges, and LGUs to the extent practicable. It also covers private entities that contract with government to develop, deploy, or maintain AI.",
+      "sections": ["Sec. 3"]
+    },
+    "A": {
+      "text_fil": "Ang may-akda ay si Rep. Robert Nazal. Layunin ang access sa maaasahang datos ng gobyerno, at ang etikal na paggamit ng AI sa pampublikong serbisyo.",
+      "text_en": "The author is Rep. Robert Nazal. The aim is access to reliable government data, and ethical use of AI in public services.",
+      "sections": ["Sec. 2"]
+    },
+    "S": {
+      "text_fil": "Para ito sa AI ng gobyerno. High-risk AI ang application na puwedeng makaapekto nang malaki sa karapatan, access sa serbisyo, benepisyo, law enforcement, trabaho, edukasyon, o legal na desisyon. Ipinagbabawal ang AI na nagsasamantala sa vulnerable, ang fully automated na final decision sa constitutional rights nang walang human review, ang systemic discrimination na walang mitigation, at ang high-risk AI na walang impact assessment. Hindi binanggit sa panukala ang pekeng video.",
+      "text_en": "This is for government AI. High-risk AI is an application that may significantly affect rights, access to services, benefits, law enforcement, employment, education, or legal determinations. It prohibits AI that exploits vulnerable people, fully automated final decisions on constitutional rights without human review, systemic discrimination without mitigation, and high-risk AI without an impact assessment. Synthetic face or voice media is not named.",
+      "sections": ["Sec. 4", "Sec. 8"]
+    },
+    "P": {
+      "text_fil": "Walang nakasaad na multang piso o bilang ng taon ng kulong. Ang hindi pagsunod ay puwedeng maging administrative liability ng opisyal sa ilalim ng civil service laws, suspension ng AI system, pagputol ng kontrata ng vendor, at referral sa oversight o prosecutorial body.",
+      "text_en": "No peso fine and no jail term are stated. Failure to comply can mean administrative liability of public officials under civil service laws, suspension of the AI system, termination of a vendor contract, and referral to an oversight or prosecutorial body.",
+      "sections": ["Sec. 17"]
+    },
+    "E": {
+      "text_fil": "Gagawin ang National Open Data and Responsible AI Council. Chair ito ng DICT. Kasama ang National Privacy Commission, Department of Justice, National Economic and Development Authority, at Civil Service Commission. Ang Council ay nagmo-monitor, nag-iimbestiga, at nagrerekomenda ng sanctions. Ang implementing rules ay gagawin sa loob ng 90 araw.",
+      "text_en": "It creates the National Open Data and Responsible AI Council, chaired by the DICT, with the National Privacy Commission, the Department of Justice, the National Economic and Development Authority, and the Civil Service Commission. The Council monitors, investigates, and recommends sanctions. Implementing rules are due within 90 days.",
+      "sections": ["Sec. 5", "Sec. 20"],
+      "body_name": "National Open Data and Responsible AI Council"
+    },
+    "R": {
+      "obligations_fil": "Ang ahensya ng gobyerno ay dapat magtayo at mag-ambag sa open data platforms, ayusin ang kalidad ng datos, at sundin ang privacy. Ang high-risk AI ay dadaan sa independent third-party review bago ang full deployment. May regular na public reporting.",
+      "obligations_en": "Government agencies must build and contribute to open data platforms, improve data quality, and follow privacy rules. High-risk AI undergoes independent third-party review before full deployment. There is periodic public reporting.",
+      "citizen_rights_fil": "May transparency, periodic public reporting, at public participation and oversight. Walang hiwalay na listahan ng bill of rights sa panukala.",
+      "citizen_rights_en": "The bill provides transparency, periodic public reporting, and public participation and oversight. It does not set out a separate bill of rights.",
+      "sections": ["Sec. 6", "Sec. 10", "Sec. 14", "Sec. 15"]
+    },
+    "not_stated": []
+  },
+  {
+    "bill_no": "HB 9304",
+    "chamber": "House",
+    "title": "An Act Establishing a National Framework for Trustworthy Artificial Intelligence in the Philippines, Providing for Risk-Based Regulation, Safety Standards, and Public Accountability, and Creating the Bureau of Artificial Intelligence Systems",
+    "short_title": "AI Governance Act of the Philippines",
+    "authors": ["Dale B. Corvera"],
+    "status": "Introduced",
+    "status_step": "isinampa",
+    "date_filed": "2026-05-18",
+    "source_url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB09304.pdf",
+    "plain_summary_fil": "Isinampa ni Rep. Dale Corvera noong Mayo 18, 2026 ang AI Governance Act. Gagawa ito ng Bureau of Artificial Intelligence Systems sa ilalim ng DICT. May multa at kulong, kasama ang deepfake na walang pahintulot.",
+    "J": {
+      "text_fil": "Saklaw ang research, design, development, training, testing, deployment, use, importation, distribution, sale, at regulation ng AI sa loob ng Pilipinas. Saklaw ang publiko at pribado, at ang foreign entity kung ang AI ay may epekto sa tao, institusyon, o merkado sa Pilipinas.",
+      "text_en": "It covers research, design, development, training, testing, deployment, use, importation, distribution, sale, and regulation of AI inside the Philippines. It covers public and private actors, and a foreign entity when the AI affects a person, institution, or market in the Philippines.",
+      "sections": ["Sec. 3"]
+    },
+    "A": {
+      "text_fil": "Ang may-akda ay si Rep. Dale B. Corvera ng Lone District ng Agusan del Norte. Layunin ang ethical, secure, at inclusive na AI, na may risk-based regulation at public accountability.",
+      "text_en": "The author is Rep. Dale B. Corvera of the Lone District of Agusan del Norte. The aim is ethical, secure, and inclusive AI, with risk-based regulation and public accountability.",
+      "sections": ["Sec. 2"]
+    },
+    "S": {
+      "text_fil": "High-risk ang AI na puwedeng makaapekto sa fundamental rights o essential services, o ginagamit sa healthcare, finance, education, employment, law enforcement, public safety, o government decision-making, at ang ginagamit sa profiling, surveillance, o biometric identification. Sakop ang training ng AI. Ipinagbabawal ang deepfake para sa impersonation, fraud, o deception nang walang consent.",
+      "text_en": "High-risk AI can affect fundamental rights or essential services, or is used in healthcare, finance, education, employment, law enforcement, public safety, or government decision-making, and AI used for profiling, surveillance, or biometric identification. Training of AI is covered. Deepfake content for impersonation, fraud, or deception without consent is prohibited.",
+      "sections": ["Sec. 3", "Sec. 14", "Sec. 32"]
+    },
+    "P": {
+      "text_fil": "Ang high-risk AI na walang registration, classification, review, o certification ay may administrative fine na hindi hihigit sa 5 milyong piso, at puwedeng ipatigil ng BAIS. Ang hindi pagsisiwalat ng paggamit ng AI ay may administrative fine na hindi hihigit sa 2 milyong piso. Ang ipinagbabawal na gawain, kasama ang deepfake nang walang consent, ay kriminal: kulong na hindi bababa sa 6 na buwan at hindi hihigit sa 6 na taon, o multa na hindi hihigit sa 2 milyong piso, o pareho.",
+      "text_en": "High-risk AI without registration, classification, review, or certification draws an administrative fine not exceeding 5 million pesos, and the BAIS can stop its use. Failure to disclose AI use draws an administrative fine not exceeding 2 million pesos. Prohibited practices, including a deepfake without consent, are criminal: imprisonment of not less than 6 months nor more than 6 years, or a fine not exceeding 2 million pesos, or both.",
+      "sections": ["Sec. 30", "Sec. 31", "Sec. 32"]
+    },
+    "E": {
+      "text_fil": "Gagawin ang Bureau of Artificial Intelligence Systems sa ilalim ng DICT. Ang BAIS ang nagkaklasipika ng high-risk AI, nagpaparehistro, at nagpapataw ng administrative fine. Ang kriminal na parusa ay sa korte.",
+      "text_en": "It creates the Bureau of Artificial Intelligence Systems under the DICT. The BAIS classifies high-risk AI, handles registration, and imposes administrative fines. Criminal penalties are imposed by a court.",
+      "sections": ["Sec. 6", "Sec. 14", "Sec. 30", "Sec. 32"],
+      "body_name": "Bureau of Artificial Intelligence Systems (BAIS)"
+    },
+    "R": {
+      "obligations_fil": "Ang nagde-deploy ay dapat magsabi, sa malinaw na wika, na AI ang ginagamit, ano ang layunin, kung may automated decision, anong datos ang pinoproseso, at paano mag-apela o humingi ng human review. Ang high-risk AI ay dapat mairehistro, masuri, ma-certify, at subaybayan.",
+      "obligations_en": "A deployer must say, in clear language, that AI is used, its purpose, whether there is an automated decision, what data is processed, and how to appeal or ask for human review. High-risk AI must be registered, reviewed, certified, and monitored.",
+      "citizen_rights_fil": "Puwede kang humingi ng injunction, actual damages, moral damages, exemplary damages, correction o deletion ng personal data o AI output, at public retraction.",
+      "citizen_rights_en": "You can seek an injunction, actual damages, moral damages, exemplary damages, correction or deletion of personal data or AI output, and a public retraction.",
+      "sections": ["Sec. 14", "Sec. 15", "Sec. 34"]
+    },
+    "not_stated": []
+  },
+  {
+    "bill_no": "HB 10362",
+    "chamber": "House",
+    "title": "An Act Providing for a National Framework for Artificial Intelligence Governance, Establishing an Artificial Intelligence Bill of Rights, Creating an Artificial Intelligence Multi-Stakeholder Advisory Council, Promoting Literacy, Institutional Readiness, Responsible Innovation, and Worker Protection, Prescribing Penalties for Violations Thereof, Appropriating Funds Therefor, and for Other Purposes",
+    "short_title": "National AI Governance Act",
+    "authors": [
+      "Jose Manuel Tadeo \"Chel\" I. Diokno",
+      "Percival V. Cendaña",
+      "Dadah Kiram Ismula",
+      "Kaka Bag-ao"
+    ],
+    "status": "Introduced",
+    "status_step": "isinampa",
+    "date_filed": "2026-07-29",
+    "source_url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB10362.pdf",
+    "plain_summary_fil": "Isinampa nina Rep. Chel Diokno at mga kasama noong Hulyo 29, 2026 ang National AI Governance Act. May AI bill of rights ito. Ang DICT ang lead agency. Ang ipinagbabawal na gawain ay may kulong na anim na buwan hanggang anim na taon.",
+    "J": {
+      "text_fil": "Saklaw ang lahat ng natural at juridical persons, publiko o pribado, na nagde-develop, nagde-deploy, nag-ooperate, nagbibigay, o gumagamit ng AI sa Pilipinas, o ang AI na may epekto sa tao, institusyon, o komunidad sa Pilipinas.",
+      "text_en": "It applies to all natural and juridical persons, public or private, that develop, deploy, operate, provide, or use AI systems in the Philippines, or whose AI systems affect persons, institutions, or communities in the Philippines.",
+      "sections": ["Sec. 4"]
+    },
+    "A": {
+      "text_fil": "Ang mga may-akda ay sina Rep. Jose Manuel Tadeo \"Chel\" I. Diokno, Rep. Percival V. Cendaña, Rep. Dadah Kiram Ismula, at Rep. Kaka Bag-ao. Layunin ang responsible at human-centered na AI, proteksyon ng manggagawa, at proteksyon ng pampublikong impormasyon laban sa synthetic media.",
+      "text_en": "The authors are Rep. Jose Manuel Tadeo \"Chel\" I. Diokno, Rep. Percival V. Cendaña, Rep. Dadah Kiram Ismula, and Rep. Kaka Bag-ao. The aim is responsible and human-centered AI, worker protection, and protection of public information from synthetic media.",
+      "sections": ["Sec. 2"]
+    },
+    "S": {
+      "text_fil": "Sakop ang AI systems at automated decision-making. High-impact AI ang sistemang malaki ang epekto sa karapatan, kaligtasan, kabuhayan, o essential services. Sakop ang synthetic media, kasama ang pagbabago ng mukha o pahayag. Ipinagbabawal ang identity theft, fraud, deceptive impersonation, pagsasamantala sa bata, unlawful surveillance, at deceptive synthetic media. May tungkulin ang employer kapag high-impact AI ang papalit sa trabaho. Hindi ginamit ng seksyon ng parusa ang pangalan ng pekeng video.",
+      "text_en": "It covers AI systems and automated decision-making. High-impact AI can significantly affect rights, safety, livelihood, or essential services. Synthetic media is covered, including a material change to a likeness or statement. It prohibits identity theft, fraud, deceptive impersonation, exploitation of children, unlawful surveillance, and deceptive synthetic media. Employers have duties when high-impact AI will replace core work. The penalty section does not name synthetic video by that common label.",
+      "sections": ["Sec. 3", "Sec. 5", "Sec. 18", "Sec. 20"]
+    },
+    "P": {
+      "text_fil": "Ang sinadyang ipinagbabawal na gawain ay may kulong na hindi bababa sa anim na buwan o higit sa anim na taon. Kung opisyal ng gobyerno, may disqualification sa pwesto. Kung dayuhan, may deportation. Walang halaga ng multang piso sa seksyon ng parusa. May civil damages kung may pinsala.",
+      "text_en": "A willful prohibited act is punished by imprisonment of not less than six months or more than six years. A public official can be disqualified from office. An alien can be deported. The penalty section states no peso fine. Civil damages are available when there is injury.",
+      "sections": ["Sec. 20", "Sec. 21", "Sec. 22"]
+    },
+    "E": {
+      "text_fil": "Ang DICT ang lead implementing at coordinating agency. May Artificial Intelligence Multi-Stakeholder Advisory Council na tagapayo. Ang DICT ay nakikipag-ugnayan sa ibang ahensya kung may violation ng existing laws.",
+      "text_en": "The DICT is the lead implementing and coordinating agency. An Artificial Intelligence Multi-Stakeholder Advisory Council advises it. The DICT coordinates with other agencies on possible violations of existing laws.",
+      "sections": ["Sec. 6", "Sec. 7", "Sec. 8"],
+      "body_name": "Department of Information and Communications Technology (DICT)"
+    },
+    "R": {
+      "obligations_fil": "Ang employer na maglalagay ng high-impact AI na papalitan ang core work ay dapat magbigay ng abiso nang hindi bababa sa anim na buwan, kumonsulta sa empleyado at unyon, at mag-alok ng libreng reskilling. Bawal ang disciplinary action na galing lang sa error ng AI kung walang sapat na training.",
+      "obligations_en": "An employer introducing high-impact AI that will substantially replace core work must give at least six months' notice, consult employees and the union, and offer free reskilling. Discipline based only on an error of a mandated AI system is prohibited when training was not adequate.",
+      "citizen_rights_fil": "May karapatan kang malaman kung high-impact AI o automated decision ang ginagamit sa iyo, sa impormasyon tungkol sa desisyon, laban sa discriminatory automated decisions, sa human review, sa privacy, sa pagbura ng personal data sa training data, sa kaligtasan, at sa disclosure ng synthetic media.",
+      "citizen_rights_en": "You have a right to know when high-impact AI or automated decision-making is used on you, to information about the decision, against discriminatory automated decisions, to human review, to privacy, to deletion of personal data from training data, to safety, and to disclosure of synthetic media.",
+      "sections": ["Sec. 5", "Sec. 18", "Sec. 20"]
+    },
+    "not_stated": []
+  },
+  {
+    "bill_no": "HB 11007",
+    "chamber": "House",
+    "title": "An Act Institutionalizing a Comprehensive Regulatory Framework on the Use of Artificial Intelligence",
+    "short_title": "Framework for Accountable and Intelligent Regulation of Artificial Intelligence (FAIR-AI) Act",
+    "authors": ["Eric G. Yap"],
+    "status": "Introduced",
+    "status_step": "isinampa",
+    "date_filed": "2026-08-27",
+    "source_url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB11007.pdf",
+    "plain_summary_fil": "Isinampa ni Rep. Eric Yap noong Agosto 27, 2026 ang FAIR-AI Act. Gagawa ito ng Philippine AI Regulation Council na chair ang DICT. Ang panggagaya ng mukha o boses nang walang pahintulot ay may multa na hindi bababa sa 2 milyong piso, o kulong na 4 hanggang 8 taon, o pareho.",
+    "J": {
+      "text_fil": "Saklaw ang tao at kumpanya, kasama ang ahensya ng gobyerno, LGU, state university, at GOCC, na nagde-develop, nagte-train, nagfa-fine-tune, nagde-deploy, o gumagamit ng AI sa public sector, essential services, critical infrastructure, commerce at employment, media, at research na may public impact. Hindi saklaw ang personal, non-commercial, educational, o artistic na paggamit, maliban kung may public deployment, critical infrastructure, personal data at scale, o material na pinsala.",
+      "text_en": "It covers natural and juridical persons, including government agencies, LGUs, state universities, and GOCCs, that develop, train, fine-tune, deploy, or use AI in the public sector, essential services, critical infrastructure, commerce and employment, media, and research with public impact. Personal, non-commercial, educational, or artistic use is outside it, unless there is public deployment, critical infrastructure, personal data at scale, or material harm.",
+      "sections": ["Sec. 3"]
+    },
+    "A": {
+      "text_fil": "Ang may-akda ay si Rep. Eric G. Yap. Layunin ang risk-proportionate na regulasyon, na may transparency, accountability, at human oversight.",
+      "text_en": "The author is Rep. Eric G. Yap. The aim is a risk-proportionate regulatory framework, with transparency, accountability, and human oversight.",
+      "sections": ["Sec. 2"]
+    },
+    "S": {
+      "text_fil": "May low-risk, medium-risk, at high-risk na klasipikasyon. Sakop ang automated decision system na gumagawa o malakas na nakakaimpluwensya ng desisyon sa karapatan, serbisyo, trabaho, benepisyo, o kalayaan. Sakop ang AI-generated content. Ipinagbabawal ang panggagaya ng tao nang walang pahintulot, at ang pag-clone ng boses, mukha, o biometric para sa exploitation, harassment, o deception. Binanggit ang deepfake sa grievance mechanism. May tungkulin tungkol sa training data provenance log.",
+      "text_en": "It uses low-risk, medium-risk, and high-risk classes. It covers an automated decision system that makes or strongly influences a decision on rights, services, employment, benefits, or liberty. AI-generated content is covered. Simulating a person without consent, and cloning a voice, face, or biometric marker for exploitation, harassment, or deception, are prohibited. Deepfakes are named in the grievance mechanism. There is a duty about a training data provenance log.",
+      "sections": ["Sec. 4", "Sec. 10", "Sec. 12"]
+    },
+    "P": {
+      "text_fil": "Ang paglabag sa Sec. 12(a), (d), (g), o (i), ayon sa teksto ng Sec. 14(a), ay may multa na 250,000 hanggang 750,000 piso, o kulong na 6 na buwan hanggang 2 taon, o pareho. Ang Sec. 12(b), (c), o (h) ay may multa na 750,000 hanggang 2 milyong piso, o kulong na 2 hanggang 4 na taon, o pareho. Ang Sec. 12(e) o (f), ang panggagaya ng tao o boses nang walang pahintulot para manakit o manloko, ay may multa na hindi bababa sa 2 milyong piso, o kulong na 4 hanggang 8 taon, o pareho.",
+      "text_en": "A violation of Sec. 12(a), (d), (g), or (i), as Sec. 14(a) writes it, is a fine of 250,000 to 750,000 pesos, or imprisonment of 6 months to 2 years, or both. Sec. 12(b), (c), or (h) is a fine of 750,000 to 2 million pesos, or imprisonment of 2 to 4 years, or both. Sec. 12(e) or (f), simulating a person or a voice without consent in order to harm or deceive, is a fine of not less than 2 million pesos, or imprisonment of 4 to 8 years, or both.",
+      "sections": ["Sec. 12", "Sec. 14"]
+    },
+    "E": {
+      "text_fil": "Gagawin ang Philippine AI Regulation Council. Chair ang DICT. Voting members din ang DEPDev, DTI, DOF, DILG, DOJ, IPOPHL, at National Privacy Commission. Ang Council ang gumagawa ng rules at ng grievance system. Ang multa at kulong sa Sec. 14 ay upon conviction.",
+      "text_en": "It creates the Philippine AI Regulation Council. The DICT chairs it. Voting members also include DEPDev, DTI, DOF, DILG, DOJ, IPOPHL, and the National Privacy Commission. The Council writes the rules and the grievance system. The fines and imprisonment in Sec. 14 follow conviction.",
+      "sections": ["Sec. 6", "Sec. 10", "Sec. 14"],
+      "body_name": "Philippine AI Regulation Council (PARC)"
+    },
+    "R": {
+      "obligations_fil": "Bago ibenta o ipamahagi ang medium-risk o high-risk na AI content, kailangan ang malinaw at machine-readable na disclosure. Bawal tanggalin ang watermark o label. Ang digital platform ay dapat may reporting mechanism at kumilos sa verified notice ng Council.",
+      "obligations_en": "Before sale or public distribution of medium-risk or high-risk AI content, a clear and machine-readable disclosure is required. Removing a watermark or label is prohibited. A digital platform must keep a reporting mechanism and act on a verified notice from the Council.",
+      "citizen_rights_fil": "May grievance at reporting mechanism sa Council. Kasama sa puwedeng iulat ang malicious synthetic media, deepfakes, o non-consensual na content.",
+      "citizen_rights_en": "The Council must keep a grievance and reporting mechanism. Reports can cover malicious synthetic media, deepfakes, or non-consensual content.",
+      "sections": ["Sec. 10", "Sec. 12"]
+    },
+    "not_stated": []
+  },
+  {
+    "bill_no": "SB 25",
+    "chamber": "Senate",
+    "title": "An Act Regulating the Development and Use of Artificial Intelligence Systems in the Philippines, Promoting Ethical and Responsible Artificial Intelligence Innovation, and Integrating Sustainability and Futures Thinking in National Policy Making, and for Other Purposes",
+    "short_title": "Artificial Intelligence Regulation Act (AIRA)",
+    "authors": ["Pia S. Cayetano"],
+    "status": "Introduced",
+    "status_step": "isinampa",
+    "date_filed": "2025-07-02",
+    "source_url": "https://senate.gov.ph/legacy/lis_bills/4649942502!.pdf",
+    "plain_summary_fil": "Isinampa ni Sen. Pia S. Cayetano noong Hulyo 2, 2025 ang Artificial Intelligence Regulation Act. Gagawa ito ng National AI Commission na magrerehistro ng AI systems. Ang deepfake para sa disinformation ay may multa na 1 milyon hanggang 5 milyong piso, o kulong na 3 hanggang 10 taon, o pareho.",
+    "J": {
+      "text_fil": "Saklaw ang development at use ng lahat ng uri ng AI sa Pilipinas, kasama ang AGI at ASI, at ang foundation models gaya ng machine learning, generative AI, neural networks, expert systems, LLM, at GPT. Saklaw ang indibidwal, korporasyon, institusyon, at ahensya ng gobyerno na nagde-develop, nagde-deploy, gumagamit, o nag-ooperate ng AI.",
+      "text_en": "It regulates the development and use of all types of AI in the Philippines, including AGI and ASI, and foundation models such as machine learning, generative AI, neural networks, expert systems, LLMs, and GPTs. It applies to individuals, corporations, institutions, and government agencies that develop, deploy, use, or operate AI.",
+      "sections": ["Sec. 4"]
+    },
+    "A": {
+      "text_fil": "Ang may-akda ay si Sen. Pia S. Cayetano. Layunin ang responsible, ethical, inclusive, transparent, at accountable na AI, ang futures thinking, ang proteksyon ng manggagawa laban sa displacement, at ang kaligtasan ng publiko.",
+      "text_en": "The author is Sen. Pia S. Cayetano. The aim is responsible, ethical, inclusive, transparent, and accountable AI, futures thinking, protection of workers from displacement, and public safety.",
+      "sections": ["Sec. 2", "Sec. 3"]
+    },
+    "S": {
+      "text_fil": "Sakop ang lahat ng uri ng AI sa Sec. 4. Ikinaklasipika ng NAIC ang AI bilang high-risk, moderate-risk, o low-risk. Kailangan ang National Registry ng AI systems. May seksyon sa AI sa trabaho. Ang deepfake ay binanggit sa parusa sa disinformation at unlawful surveillance.",
+      "text_en": "All types of AI in Sec. 4 are covered. The NAIC classifies AI as high-risk, moderate-risk, or low-risk. A National Registry of AI systems is required. There is a section on AI in employment. Deepfakes are named in the penalty for disinformation and unlawful surveillance.",
+      "sections": ["Sec. 4", "Sec. 9", "Sec. 11", "Sec. 18", "Sec. 20"]
+    },
+    "P": {
+      "text_fil": "Ang AI na walang rehistro ay may multa na 500,000 hanggang 5 milyong piso, o kulong na 6 na buwan hanggang 3 taon, o pareho, at puwedeng bawiin ang permit. Ang paggamit ng AI para mandaya, magtago ng krimen, o manakit ay may multa na 2 milyon hanggang 10 milyong piso, o kulong na 6 hanggang 12 taon, o pareho. Ang hindi pag-label ng AI content sa sensitive na konteksto ay may multa na 300,000 hanggang 1 milyong piso, o kulong na 6 na buwan hanggang 2 taon, o pareho. Ang deepfake, disinformation, o unlawful surveillance ay may multa na 1 milyon hanggang 5 milyong piso, o kulong na 3 hanggang 10 taon, o pareho.",
+      "text_en": "An unregistered AI system draws a fine of 500,000 to 5 million pesos, or imprisonment of 6 months to 3 years, or both, and a permit can be revoked. Using AI to commit fraud, conceal a crime, or cause harm draws a fine of 2 million to 10 million pesos, or imprisonment of 6 to 12 years, or both. Failure to label AI content in a sensitive context draws a fine of 300,000 to 1 million pesos, or imprisonment of 6 months to 2 years, or both. Deepfakes, disinformation, or unlawful surveillance draw a fine of 1 million to 5 million pesos, or imprisonment of 3 to 10 years, or both.",
+      "sections": ["Sec. 20"]
+    },
+    "E": {
+      "text_fil": "Itatatag ang National AI Commission, naka-attach sa DOST. Chair ang Secretary ng DOST. Vice chair ang Secretary ng DICT. May original at exclusive jurisdiction ito sa mga bagay ng AI, may quasi-judicial power, at puwede itong maglagay ng administrative sanctions. Ang kriminal na parusa ay sa korte.",
+      "text_en": "It establishes the National AI Commission, attached to the DOST. The DOST Secretary chairs it. The DICT Secretary is vice chair. It has original and exclusive jurisdiction over AI matters, quasi-judicial power, and it can impose administrative sanctions. Criminal penalties are imposed by a court.",
+      "sections": ["Sec. 5", "Sec. 6", "Sec. 7", "Sec. 20"],
+      "body_name": "National AI Commission (NAIC)"
+    },
+    "R": {
+      "obligations_fil": "Dapat irehistro sa NAIC ang AI system bago ito i-import, ibenta, i-deploy, o gawing available sa publiko. May mga tungkulin ang developer, deployer, at operator. Ang NAIC, kasama ang mga ahensya ng trabaho, ay gagawa ng upskilling at ng monitoring ng layoff dahil sa AI.",
+      "obligations_en": "An AI system must be registered with the NAIC before it is imported, sold, deployed, or made available to the public. Developers, deployers, and operators have duties. The NAIC, with labor agencies, sets upskilling and monitoring of AI-related layoffs.",
+      "citizen_rights_fil": "Gagawan ng online portal ang publiko para makita ang rehistradong AI, maghain ng reklamo, at mag-ulat ng pinsala.",
+      "citizen_rights_en": "The public gets an online portal to see registered AI systems, file a complaint, and report harm.",
+      "sections": ["Sec. 9", "Sec. 11", "Sec. 17", "Sec. 18"]
+    },
+    "not_stated": []
+  }
+]

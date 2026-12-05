@@ -1,0 +1,204 @@
+/* Landing page motion. Every movement lives inside prefers-reduced-motion: no-preference,
+   so a reader who asks for reduced motion gets the final, static state. */
+
+:root {
+  --pl-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Pressable elements: instant feedback, no motion needed to read the page. */
+.pl-press {
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+/* Clickable cards: border and shadow respond for everyone, the lift only with motion allowed. */
+.pl-lift {
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pl-lift:hover {
+    border-color: #0b4fd9;
+    box-shadow: 0 10px 24px -12px rgb(12 27 51 / 0.28);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pl-press {
+    transition:
+      background-color 150ms ease,
+      color 150ms ease,
+      border-color 150ms ease,
+      transform 160ms var(--pl-ease-out);
+  }
+  .pl-press:active {
+    transform: scale(0.97);
+  }
+
+  .pl-lift {
+    transition:
+      border-color 200ms ease,
+      box-shadow 200ms ease,
+      transform 240ms var(--pl-ease-out);
+  }
+  .pl-lift:active {
+    transform: scale(0.985);
+  }
+  .pl-arrow {
+    transition: transform 200ms var(--pl-ease-out);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .pl-lift:hover {
+      transform: translateY(-3px);
+    }
+    .pl-lift:hover .pl-arrow,
+    .pl-press:hover .pl-arrow {
+      transform: translateX(3px);
+    }
+  }
+
+  /* Hero copy: staggered rise on first paint. */
+  .pl-rise {
+    animation: pl-rise 640ms var(--pl-ease-out) both;
+    animation-delay: var(--pl-delay, 0ms);
+  }
+
+  /* Scroll reveal. Hidden only after RevealRoot has run, so content never stays hidden without JS. */
+  .pl-reveal-ready [data-reveal] {
+    transition:
+      opacity 640ms var(--pl-ease-out),
+      transform 640ms var(--pl-ease-out);
+    transition-delay: var(--pl-delay, 0ms);
+  }
+  .pl-reveal-ready [data-reveal]:not([data-shown]) {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  /* Status rail draws from left to right when its section appears. */
+  .pl-rail {
+    transform-origin: left center;
+    transition: transform 900ms cubic-bezier(0.77, 0, 0.175, 1) 200ms;
+  }
+  .pl-reveal-ready [data-reveal]:not([data-shown]) .pl-rail {
+    transform: scaleX(0);
+  }
+
+  /* Ask demo in the hero: question by voice, then a cited answer. */
+  .pl-chat-in {
+    animation: pl-chat-in 420ms var(--pl-ease-out) both;
+    animation-delay: var(--pl-delay, 0ms);
+  }
+  .pl-wave-bar {
+    transform-origin: center;
+    animation: pl-wave 480ms ease-in-out alternate backwards;
+    animation-iteration-count: 3;
+    animation-delay: calc(500ms + var(--pl-bar, 0ms));
+  }
+  .pl-typing {
+    animation: pl-typing 1100ms ease both;
+    animation-delay: 2200ms;
+  }
+  .pl-typing-dot {
+    animation: pl-dot 900ms ease-in-out infinite;
+    animation-delay: var(--pl-bar, 0ms);
+  }
+  .pl-cite {
+    animation:
+      pl-chat-in 420ms var(--pl-ease-out) both,
+      pl-cite-flash 1400ms ease 400ms both;
+    animation-delay: 3700ms, 4000ms;
+  }
+  .pl-live-dot {
+    animation: pl-live 900ms ease-in-out 2 alternate;
+    animation-delay: 400ms;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pl-motion-only {
+    display: none;
+  }
+  .pl-typing {
+    display: none;
+  }
+}
+
+@keyframes pl-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes pl-chat-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+@keyframes pl-wave {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+/* Typing dots show while Palitaw reads the bill, then give way to the answer in the same spot. */
+@keyframes pl-typing {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  15%,
+  85% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(0);
+    visibility: hidden;
+  }
+}
+
+@keyframes pl-dot {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes pl-cite-flash {
+  0% {
+    box-shadow: 0 0 0 0 rgb(11 79 217 / 0);
+  }
+  30% {
+    box-shadow: 0 0 0 4px rgb(11 79 217 / 0.22);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(11 79 217 / 0);
+  }
+}
+
+@keyframes pl-live {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.3;
+  }
+}

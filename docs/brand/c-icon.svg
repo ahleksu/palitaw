@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><title>Palitaw</title><rect width="64" height="64" rx="14" fill="#F5E9CF"/>
+<path d="M6 58C9 31 31 9 58 6C55 33 33 55 6 58Z" fill="#2E7D46"/>
+<path d="M17 33L31 47M24 25L39 40M33 18L46 31" stroke="#47975E" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M8 56L56 8" stroke="#1C5A31" stroke-width="2.4" stroke-linecap="round"/>
+<g transform="rotate(-12 32 33)">
+<ellipse cx="32" cy="33" rx="18" ry="10" fill="#FFFFFF"/>
+<path d="M-2.9 0C-2.9 -1.67 1.01 -1.45 2.9 0C1.01 1.45 -2.9 1.67 -2.9 0Z" fill="#C98A2E" transform="translate(24.5 30.5) rotate(-25)"/><path d="M-2.9 0C-2.9 -1.67 1.01 -1.45 2.9 0C1.01 1.45 -2.9 1.67 -2.9 0Z" fill="#C98A2E" transform="translate(33 28) rotate(12)"/><path d="M-2.9 0C-2.9 -1.67 1.01 -1.45 2.9 0C1.01 1.45 -2.9 1.67 -2.9 0Z" fill="#C98A2E" transform="translate(40.5 32) rotate(-38)"/>
+</g></svg>

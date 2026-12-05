@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "palitaw",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-15",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "GROK_MODEL": "grok-4-fast",
+    "BUDGET_USD": "5"
+  },
+  "d1_databases": [
+    { "binding": "BUDGET", "database_name": "palitaw-budget", "database_id": "67360380-37ce-4db3-bf8a-d16374e56dc3" }
+  ],
+  "routes": [{ "pattern": "palitaw.ahleksu.dev", "custom_domain": true }],
+  "workers_dev": true,
+  // Gemini refuses calls from some Cloudflare locations (Hong Kong: "User location is not supported"),
+  // so the worker always runs in Singapore, whichever data center the visitor reaches.
+  "placement": { "mode": "targeted", "region": "gcp:asia-southeast1" },
+  "observability": {
+    "enabled": true
+  }
+}
