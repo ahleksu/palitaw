@@ -86,7 +86,7 @@ When you run `grilling`, `grill-with-docs`, or `grill-me`, save the session as y
 | `src/components/` | Client components. `Language.tsx` holds speech playback and the device-voice fallback. `talk-copy.ts` holds the UI text in 7 languages |
 | `src/lib/` | `bills.ts` (cache access), `tools.ts` (bill search, compare, cache-mode answers), `prompt.ts`, `budget.ts` (spending cap), `voice.ts` (recording) |
 | `data/` | `bills.json` (the bill cache) and `translations/ceb.json` |
-| `scripts/` | `check-bills.mjs`, `extract.mjs`, and the commit check |
+| `scripts/` | `check-bills.mjs`, `extract.mjs` with `merge-bills.mjs`, and the commit check |
 | `docs/` | Architecture diagram, brand files, submission material, voice samples |
 | `wrangler.jsonc` | Worker configuration: D1 binding, placement, custom domain, vars |
 
@@ -151,6 +151,7 @@ The Issue owns the problem and accepted outcome. The PR owns delivered scope and
 
 - The repo has no unit or end-to-end test runner yet. The gates for every PR are `npm run check` (the bill cache) and `npm run build` (the build and the type check).
 - `node --test scripts/check-commit-msg.test.mjs` tests the commit check. CI runs it in `commits.yml`.
+- `node --test scripts/merge-bills.test.mjs` tests how `scripts/extract.mjs` merges bills into the cache. CI does not run it, so run it after a change to either script.
 - A change to the voice, chat, or language flow needs a manual run in the browser: ask one question by voice and one by text, in Filipino and in one regional language, and confirm that the answer cites a bill and section and is read aloud.
 - A change to a paid route must also show the fallback: with the cap reached or the key missing, chat answers from the cache and speech uses the device voice.
 - Add a test runner through a `maintenance.md` Issue before adding logic that cannot be checked by hand.
