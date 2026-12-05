@@ -11,3 +11,12 @@ node_modules
 *.tsbuildinfo
 .claude/
 .cursor/
+
+# setup-project: local project context (managed)
+/docs/ARCHITECTURE.md
+/docs/ARCHITECTURE_ESSENTIALS.md
+/docs/SECURITY.md
+/docs/TEST_CASES.md
+/docs/setup/
+/docs/spec/
+/docs/retro/

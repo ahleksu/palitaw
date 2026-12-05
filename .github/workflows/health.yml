@@ -1,0 +1,55 @@
+# CI health on the default branch (G5). Written by /setup-project.
+# Once a day, it reads the latest completed run of each active workflow on the
+# default branch. For each red one, it opens a needs-triage Issue, or comments
+# on the open Issue with the same title, so a rerun never duplicates it.
+# It only reads runs and writes Issues. Run /operate to prepare a revert PR.
+name: health
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+
+jobs:
+  ci-health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the latest run of each workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          gh label create needs-triage --repo "$REPO" --color ededed --description "Drafted. Not triaged yet" >/dev/null 2>&1 || true
+          red=0
+          while IFS=$'\t' read -r id name; do
+            run=$(gh run list --repo "$REPO" --workflow "$id" --branch "$BRANCH" --status completed --limit 1 \
+              --json conclusion,url,headSha --jq '.[0] // empty | [.conclusion, .url, .headSha] | @tsv')
+            [ -z "$run" ] && { echo "ok: $name: no runs"; continue; }
+            IFS=$'\t' read -r conclusion url sha <<< "$run"
+            case "$conclusion" in
+              failure|timed_out|startup_failure) ;;
+              *) echo "ok: $name: $conclusion"; continue ;;
+            esac
+            red=1
+            export TITLE="CI red on $BRANCH: $name"
+            pr=$(gh api "repos/$REPO/commits/$sha/pulls" --jq '.[0].number // empty' 2>/dev/null || true)
+            body=$(printf 'The latest `%s` run on `%s` failed: %s\nCommit: %s\nMerged by: %s\n\nNext: run `/operate` to prepare a revert PR, then verify it before it merges.' \
+              "$name" "$BRANCH" "$url" "$sha" "${pr:+#$pr}")
+            issue=$(gh issue list --repo "$REPO" --state open --search "\"$TITLE\" in:title" --json number,title \
+              --jq '[.[] | select(.title == env.TITLE)][0].number // empty')
+            echo "red: $name ($url)"
+            if [ -n "${DRY_RUN:-}" ]; then echo "would ${issue:+comment on #$issue}${issue:-open an Issue}: $TITLE"
+            elif [ -n "$issue" ]; then gh issue comment "$issue" --repo "$REPO" --body "$body"
+            else gh issue create --repo "$REPO" --title "$TITLE" --label needs-triage --body "$body"
+            fi
+          done < <(gh api "repos/$REPO/actions/workflows" \
+            --jq '.workflows[] | select(.state == "active") | select(.path | test("/health\\.ya?ml$") | not) | [.id, .name] | @tsv')
+          exit "$red"

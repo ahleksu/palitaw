@@ -1,0 +1,51 @@
+# Conventional Commits and no agent attribution, for every commit and PR title.
+# The local .githooks/commit-msg hook runs the same script. This job catches commits from forks.
+name: commits
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  conventional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test the commit check
+        run: node --test scripts/check-commit-msg.test.mjs
+      - name: Check the PR title
+        if: github.event_name == 'pull_request'
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: printf '%s\n' "$TITLE" | node scripts/check-commit-msg.mjs -
+      - name: Check each commit message
+        env:
+          BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          # A new branch or a force push leaves no usable base, so check the head commit only.
+          if git cat-file -e "$BASE^{commit}" 2>/dev/null && git merge-base --is-ancestor "$BASE" "$HEAD"; then
+            range="$BASE..$HEAD"
+          else
+            range="-1 $HEAD"
+          fi
+          fail=0
+          for sha in $(git rev-list --no-merges $range); do
+            if ! git log -1 --format=%B "$sha" | node scripts/check-commit-msg.mjs -; then
+              echo "::error::Commit $sha does not pass the commit check."
+              fail=1
+            fi
+          done
+          exit "$fail"

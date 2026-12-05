@@ -94,3 +94,27 @@ Colors and type follow the [BETTERGOV.PH design guide](https://bettergov.ph/desi
 - Voice input needs Gemini. There is no second transcription service.
 - Gemini voice prices in `src/lib/budget.ts` are the 2026 prices. Google doubles the Gemini 3.8 Flash TTS price on 2027-01-01, so update the price table then.
 - SapinSapin AI publishes SpeechT5 voice models for Philippine languages. Palitaw does not use them, because the public demo often takes 10 to 20 seconds for one answer.
+
+## Project context
+
+Coding agents start from [AGENTS.md](AGENTS.md). `CLAUDE.md` and `GEMINI.md` link to it. Domain terms are in [GLOSSARY.md](GLOSSARY.md). The full architecture and the threat model stay on the maintainer's machine and are not in Git.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before you file an Issue or open a pull request. Every ordinary change starts from an Issue. Commit messages and PR titles follow Conventional Commits. `scripts/check-commit-msg.mjs` checks them in the local hook and in CI. Turn on the hook once per clone:
+
+```bash
+git config core.hooksPath .githooks
+```
+
+## Security
+
+Report a suspected vulnerability by email, as [SECURITY.md](SECURITY.md) describes. Do not put vulnerability details in a public Issue.
+
+## Changelog
+
+User-facing changes are in [CHANGELOG.md](CHANGELOG.md), under `Unreleased` until a release.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
