@@ -89,6 +89,7 @@ Colors and type follow the [BETTERGOV.PH design guide](https://bettergov.ph/desi
 
 ## Limits
 
+- The paid APIs are off for now. The live site answers from the bill cache and reads aloud with the device voice. Voice input and translation into Ilocano, Hiligaynon, Waray, and Bikol do not work. A banner on every page says so.
 - The summaries quote section numbers from the filed text. A field that the bill does not state is marked "Hindi binanggit sa panukala."
 - Status for bills that are not in the open-congress extract is "Isinampa," because the PDF shows introduction and not a later committee record. HB 1920 and HB 2827 are "Komite" because the open-congress record says pending in committee.
 - Voice input needs Gemini. There is no second transcription service.

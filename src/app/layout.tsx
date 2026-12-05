@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Figtree, Inter, JetBrains_Mono } from "next/font/google";
-import { LanguageProvider } from "@/components/Language";
+import { LanguageProvider, OffNotice } from "@/components/Language";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 
@@ -31,7 +31,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fil" className={cn(display.variable, body.variable, mono.variable)}>
       <body>
-        <LanguageProvider>{children}</LanguageProvider>
+        <LanguageProvider>
+          <OffNotice />
+          {children}
+        </LanguageProvider>
       </body>
     </html>
   );

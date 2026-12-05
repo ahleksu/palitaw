@@ -33,6 +33,7 @@ type Copy = {
   voiceFail: string;
   stop: string;
   translating: string;
+  notice: string;
   jasper: { key: "J" | "A" | "S" | "P" | "E" | "R"; q: string }[];
 };
 
@@ -56,6 +57,7 @@ const COPY: Record<Lang, Copy> = {
     voiceFail: "Hindi gumana ang boses. Puwede pa ring mag-type, at basahin nang malakas ang sagot.",
     stop: "Ihinto ang boses",
     translating: "Isinasalin...",
+    notice: "Naka-off muna ang voice at AI chat. May tanong? Sumulat sa",
     jasper: [
       { key: "J", q: "Saan at kanino ito sasaklaw?" },
       { key: "A", q: "Sino ang may-akda at ano ang layunin?" },
@@ -84,6 +86,7 @@ const COPY: Record<Lang, Copy> = {
     voiceFail: "Voice did not start. You can still type, and read the answer aloud.",
     stop: "Stop audio",
     translating: "Translating...",
+    notice: "Voice and AI chat are off for now. Questions? Write on",
     jasper: [
       { key: "J", q: "Where and who does it cover?" },
       { key: "A", q: "Who wrote it and what is the aim?" },
@@ -112,6 +115,7 @@ const COPY: Record<Lang, Copy> = {
     voiceFail: "Wala mogana ang tingog. Puwede gihapon mag-type, ug basahon og kusog ang tubag.",
     stop: "Hunonga ang tingog",
     translating: "Ginahubad...",
+    notice: "Gipalong sa karon ang voice ug AI chat. Naay pangutana? Pagsulat sa",
     jasper: [
       { key: "J", q: "Asa ug kinsa ang sakop niini?" },
       { key: "A", q: "Kinsa ang naghimo ug unsa ang tumong?" },
@@ -140,6 +144,7 @@ const COPY: Record<Lang, Copy> = {
     voiceFail: "Saan a nagrugi ti timek. Mabalin latta ti ag-type, ken basaen a napigsa ti sungbat.",
     stop: "Isardeng ti timek",
     translating: "Maiyulog...",
+    notice: "Naiddep pay ti voice ken AI chat. Adda saludsodmo? Agsurat iti",
     jasper: [
       { key: "J", q: "Sadino ken sino ti saklawna?" },
       { key: "A", q: "Sino ti nangisurat ken ania ti panggepna?" },
@@ -168,6 +173,7 @@ const COPY: Record<Lang, Copy> = {
     voiceFail: "Wala nagsugod ang tingog. Sarang gihapon mag-type, kag basahon sing mabaskog ang sabat.",
     stop: "Untata ang tingog",
     translating: "Ginahubad...",
+    notice: "Ginpatay anay ang voice kag AI chat. May pamangkot ka? Magsulat sa",
     jasper: [
       { key: "J", q: "Diin kag sin-o ang nasakupan?" },
       { key: "A", q: "Sin-o ang nagsulat kag ano ang tuyo?" },
@@ -196,6 +202,7 @@ const COPY: Record<Lang, Copy> = {
     voiceFail: "Waray tumikang an tingog. Puwede pa mag-type, ngan basahon hin kusog an baton.",
     stop: "Pundoha an tingog",
     translating: "Ginhuhubad...",
+    notice: "Gin-off anay an voice ngan AI chat. May pakiana ka? Pagsurat ha",
     jasper: [
       { key: "J", q: "Hain ngan hin-o an nasakupan?" },
       { key: "A", q: "Hin-o an nagsurat ngan ano an katuyoan?" },
@@ -224,6 +231,7 @@ const COPY: Record<Lang, Copy> = {
     voiceFail: "Dai nagpoon an tingog. Puwede pa mag-type, asin basahon nin kusog an simbag.",
     stop: "Pundoha an tingog",
     translating: "Pigtatradusir...",
+    notice: "Pinaraong muna an voice asin AI chat. May hapot ka? Magsurat sa",
     jasper: [
       { key: "J", q: "Sain asin sisay an sakop?" },
       { key: "A", q: "Sisay an nagsurat asin ano an katuyuhan?" },
@@ -412,4 +420,17 @@ function speakWithPhone(text: string, lang: Lang) {
   utterance.onend = () => setSpeaking("idle");
   utterance.onerror = () => setSpeaking("idle");
   window.speechSynthesis.speak(utterance);
+}
+
+export function OffNotice() {
+  const { copy } = useLang();
+  return (
+    <p role="note" className="border-b border-border bg-accent px-4 py-2 text-center text-sm text-accent-foreground">
+      {copy.notice}{" "}
+      <a className="font-medium underline" href="https://github.com/ahleksu/palitaw/issues">
+        GitHub
+      </a>
+      .
+    </p>
+  );
 }
