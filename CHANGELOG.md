@@ -10,6 +10,8 @@ Public entries end with their originating Issue reference, for example `(#42)`. 
 
 ### Changed
 
+- Turned off voice input, AI chat, and regional translation for now. A banner on every page says so and links to the GitHub repo. Bill cards, compare, cache answers, and the device voice still work. (#1)
+
 ### Deprecated
 
 ### Removed
