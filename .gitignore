@@ -9,6 +9,8 @@ node_modules
 .wrangler
 .dev.vars
 *.tsbuildinfo
+/data/sources/
+/data/bills.backup.json
 .claude/
 .cursor/
 
