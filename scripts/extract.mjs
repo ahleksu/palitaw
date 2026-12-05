@@ -1,10 +1,11 @@
 /**
- * Rebuild data/bills.json from plain-text bills in data/sources.
+ * Extract the plain-text bills in data/sources and merge them into data/bills.json by bill_no.
  * Needs XAI_API_KEY and GROK_MODEL. The committed data/bills.json is the cache,
  * so the app runs when this script is not used.
  */
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { mergeBills } from "./merge-bills.mjs";
 
 const key = process.env.XAI_API_KEY;
 const model = process.env.GROK_MODEL || "grok-4-fast";
@@ -69,5 +70,7 @@ for (const file of files) {
   console.log("extracted", file);
 }
 
-writeFileSync(path.join(process.cwd(), "data", "bills.json"), JSON.stringify(bills, null, 2));
-console.log("wrote", bills.length);
+const cachePath = path.join(process.cwd(), "data", "bills.json");
+const merged = mergeBills(JSON.parse(readFileSync(cachePath, "utf8")), bills);
+writeFileSync(cachePath, JSON.stringify(merged, null, 2) + "\n");
+console.log("merged", bills.length, "into", merged.length, "bills");

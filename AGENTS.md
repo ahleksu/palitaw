@@ -101,6 +101,7 @@ When you run `grilling`, `grill-with-docs`, or `grill-me`, save the session as y
 | `npm run preview` | Build for Workers and run it locally with Wrangler | Declared |
 | `npm run deploy` | Build for Workers and deploy to Cloudflare | Declared. Deploys only on an explicit request |
 | `node --test scripts/check-commit-msg.test.mjs` | Test the commit check | Ran in Setup: 4 pass |
+| `node --test scripts/merge-bills.test.mjs` | Test how `scripts/extract.mjs` merges bills into the cache | Ran: 4 pass |
 | `git config core.hooksPath .githooks` | Turn on the local commit-msg hook, once per clone | Declared |
 
 Treat a configured command as declared until it is actually executed. Report the exact command and result.

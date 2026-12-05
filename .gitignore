@@ -9,6 +9,7 @@ node_modules
 .wrangler
 .dev.vars
 *.tsbuildinfo
+/data/sources/
 .claude/
 .cursor/
 
