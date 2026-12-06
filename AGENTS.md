@@ -115,6 +115,7 @@ Treat a configured command as declared until it is actually executed. Report the
 4. `data/bills.json` and `data/translations/` are read-only when the app runs. Only `scripts/extract.mjs` rebuilds them.
 5. Every answer about a bill cites the bill number and section from the cache. The app does not give legal advice and does not say whether a bill is good or bad.
 6. Each step that uses an outside service keeps its fallback: the cache for chat, the Grok voice and then the device voice for speech. The Worker stays in `gcp:asia-southeast1`, because Gemini refuses some Cloudflare locations.
+7. Every piece of user-facing text goes in a copy table: `COPY` in `src/components/Language.tsx`, `src/components/talk-copy.ts`, or `src/components/landing/landing-copy.ts`. Each table is a `Record<Lang, ...>`, so the build fails until all 7 languages have the text. Do not hardcode text in a page or component.
 
 ## Development Workflow
 
