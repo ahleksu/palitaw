@@ -86,7 +86,7 @@ When you run `grilling`, `grill-with-docs`, or `grill-me`, save the session as y
 | `src/components/` | Client components. `Language.tsx` holds speech playback and the device-voice fallback. `talk-copy.ts` holds the UI text in 7 languages |
 | `src/lib/` | `bills.ts` (cache access), `tools.ts` (bill search, compare, cache-mode answers), `prompt.ts`, `budget.ts` (spending cap), `voice.ts` (recording) |
 | `data/` | `bills.json` (the bill cache) and `translations/ceb.json` |
-| `scripts/` | `check-bills.mjs`, `extract.mjs` with `merge-bills.mjs`, and the commit check |
+| `scripts/` | `check-bills.mjs`, `extract.mjs` with `merge-bills.mjs`, the deploy key check, and the commit check |
 | `docs/` | Architecture diagram, brand files, submission material, voice samples |
 | `wrangler.jsonc` | Worker configuration: D1 binding, placement, custom domain, vars |
 
@@ -102,6 +102,7 @@ When you run `grilling`, `grill-with-docs`, or `grill-me`, save the session as y
 | `npm run deploy` | Build for Workers and deploy to Cloudflare | Declared. Deploys only on an explicit request |
 | `node --test scripts/check-commit-msg.test.mjs` | Test the commit check | Ran in Setup: 4 pass |
 | `node --test scripts/merge-bills.test.mjs` | Test how `scripts/extract.mjs` merges bills into the cache | Ran: 4 pass |
+| `node --test scripts/check-bundle-keys.test.mjs` | Test the check that `npm run deploy` runs to stop a build that holds an API key | Ran: 3 pass |
 | `git config core.hooksPath .githooks` | Turn on the local commit-msg hook, once per clone | Declared |
 
 Treat a configured command as declared until it is actually executed. Report the exact command and result.
