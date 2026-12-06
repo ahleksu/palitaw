@@ -86,7 +86,7 @@ When you run `grilling`, `grill-with-docs`, or `grill-me`, save the session as y
 | `src/components/` | Client components. `Language.tsx` holds speech playback and the device-voice fallback. `talk-copy.ts` holds the UI text in 7 languages |
 | `src/lib/` | `bills.ts` (cache access), `tools.ts` (bill search, compare, cache-mode answers), `prompt.ts`, `budget.ts` (spending cap), `voice.ts` (recording) |
 | `data/` | `bills.json` (the bill cache) and `translations/ceb.json` |
-| `scripts/` | `check-bills.mjs`, `extract.mjs` with `merge-bills.mjs`, and the commit check |
+| `scripts/` | `check-bills.mjs`, `extract.mjs` with `merge-bills.mjs`, the deploy key check, and the commit check |
 | `docs/` | Architecture diagram, brand files, submission material, voice samples |
 | `wrangler.jsonc` | Worker configuration: D1 binding, placement, custom domain, vars |
 
@@ -102,6 +102,7 @@ When you run `grilling`, `grill-with-docs`, or `grill-me`, save the session as y
 | `npm run deploy` | Build for Workers and deploy to Cloudflare | Declared. Deploys only on an explicit request |
 | `node --test scripts/check-commit-msg.test.mjs` | Test the commit check | Ran in Setup: 4 pass |
 | `node --test scripts/merge-bills.test.mjs` | Test how `scripts/extract.mjs` merges bills into the cache | Ran: 4 pass |
+| `node --test scripts/check-bundle-keys.test.mjs` | Test the check that `npm run deploy` runs to stop a build that holds an API key | Ran: 3 pass |
 | `git config core.hooksPath .githooks` | Turn on the local commit-msg hook, once per clone | Declared |
 
 Treat a configured command as declared until it is actually executed. Report the exact command and result.
@@ -114,6 +115,7 @@ Treat a configured command as declared until it is actually executed. Report the
 4. `data/bills.json` and `data/translations/` are read-only when the app runs. Only `scripts/extract.mjs` rebuilds them.
 5. Every answer about a bill cites the bill number and section from the cache. The app does not give legal advice and does not say whether a bill is good or bad.
 6. Each step that uses an outside service keeps its fallback: the cache for chat, the Grok voice and then the device voice for speech. The Worker stays in `gcp:asia-southeast1`, because Gemini refuses some Cloudflare locations.
+7. Every piece of user-facing text goes in a copy table: `COPY` in `src/components/Language.tsx`, `src/components/talk-copy.ts`, or `src/components/landing/landing-copy.ts`. Each table is a `Record<Lang, ...>`, so the build fails until all 7 languages have the text. Do not hardcode text in a page or component.
 
 ## Development Workflow
 
