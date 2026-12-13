@@ -88,6 +88,7 @@ npm run check
 npm run build
 node --test scripts/check-commit-msg.test.mjs
 node --test scripts/merge-bills.test.mjs
+node --test scripts/check-bundle-keys.test.mjs
 ```
 
 The repo has no unit or end-to-end test runner yet. For a change to voice, chat, or languages, also run the app and describe what you tried in the PR `Verification` section. CI runs the commit check on every commit and on the PR title.

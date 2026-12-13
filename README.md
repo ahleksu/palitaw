@@ -188,7 +188,7 @@ The app runs on Cloudflare Workers through OpenNext. `wrangler.jsonc` holds the 
    npx wrangler secret put GEMINI_API_KEY
    ```
 
-5. Move `.env` out of the project folder, deploy, and move it back. The OpenNext build copies a local `.env` into the Worker code. If you skip this step, the keys in `.env` go to Cloudflare and stay live, even after you delete the Worker secrets.
+5. Move `.env` out of the project folder, deploy, and move it back. The OpenNext build copies a local `.env` into the Worker code. If you skip this step, the keys in `.env` go to Cloudflare and stay live, even after you delete the Worker secrets. `npm run deploy` checks the build and stops before the upload if it finds a key.
 
    ```bash
    mv .env ../palitaw.env
