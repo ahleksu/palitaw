@@ -48,7 +48,7 @@ This repository uses these role overlays: Software Engineer.
 
 | Hat | Load these skills | Verify target |
 | --- | --- | --- |
-| Software Engineer | `tdd`, `principle-type-system-discipline`, `principle-boundary-discipline` | The web app, through its `verify-palitaw` skill once it exists |
+| Software Engineer | `tdd`, and `principles` with its files `principle-type-system-discipline` and `principle-boundary-discipline` | The web app, through its `verify-palitaw` skill once it exists |
 
 Before a non-trivial task, load the `principles` index and apply the principle that matches the step. Before any loop of agent work, apply `principle-bound-every-loop`. Prove changes with the running web app (`npm run dev` on `http://localhost:3000`, and https://palitaw.ahleksu.dev after a deploy) before you report them done.
 
